@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GL Express - Motoboy para Entregas e Coletas</title>
+    <meta name="description" content="Entregas rápidas e eficientes para pessoas físicas e empresas. Atendimento 24h, WhatsApp direto, motoboy confiável na sua região.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="contact-info">
+                    <a href="https://wa.me/5511999999999" target="_blank" class="whatsapp-link">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>(11) 99999-9999</span>
+                    </a>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="header-main">
+                <div class="logo">
+                    <h1><i class="fas fa-motorcycle"></i> GL Express</h1>
+                </div>
+                <a href="https://wa.me/5511999999999?text=Olá! Preciso solicitar um motoboy." target="_blank" class="btn-primary">
+                    <i class="fab fa-whatsapp"></i>
+                    Solicitar Motoboy
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Entregas Rápidas em Toda Região: Pessoas Físicas e Empresas!</h1>
+                <p>Atendemos toda a Grande São Paulo com entregas rápidas e eficientes. Conte conosco para transporte seguro e pontual, seja você pessoa física ou empresa.</p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/5511999999999?text=Olá! Gostaria de solicitar um orçamento." target="_blank" class="btn-primary btn-large">
+                        <i class="fab fa-whatsapp"></i>
+                        Solicitar Orçamento
+                    </a>
+                    <a href="#contato" class="btn-secondary">Fale Conosco</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-motorcycle"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Form Section -->
+    <section class="quote-section" id="orcamento">
+        <div class="container">
+            <h2>Solicite Seu Orçamento</h2>
+            <p>Motoboy para Coletas e Entregas em São Paulo</p>
+            
+            <form class="quote-form" id="quoteForm">
+                <div class="form-group">
+                    <label for="nome">Seu nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="transporte">O que será transportado?</label>
+                    <textarea id="transporte" name="transporte" rows="3" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="coleta">Endereço de coleta:</label>
+                    <input type="text" id="coleta" name="coleta" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="entrega">Endereço de entrega:</label>
+                    <input type="text" id="entrega" name="entrega" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="whatsapp">Seu WhatsApp:</label>
+                    <input type="tel" id="whatsapp" name="whatsapp" placeholder="(11) 99999-9999" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Forma de pagamento:</label>
+                    <div class="payment-options">
+                        <label class="radio-option">
+                            <input type="radio" name="pagamento" value="pix" checked>
+                            <span>Pix</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="pagamento" value="transferencia">
+                            <span>Transferência Bancária</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="pagamento" value="dinheiro">
+                            <span>Dinheiro</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn-primary btn-full">
+                    <i class="fab fa-whatsapp"></i>
+                    Enviar Solicitação via WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="servicos">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <p>Com a GL Express você encontra soluções eficientes para atender a sua necessidade em qualquer etapa de sua logística.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Documentos e Exames</h3>
+                    <p>Retirada e Entrega de documentos e exames laboratoriais com rapidez e segurança.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Peças em Geral</h3>
+                    <p>Retirada e Entrega de peças até 20kg com cuidado e pontualidade.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Cartórios e Correios</h3>
+                    <p>Evite ficar horas na fila. Deixe suas entregas cartoriares conosco.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Utilitários</h3>
+                    <p>Transporte de volumes maiores com nossos veículos utilitários.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Entregas Urgentes</h3>
+                    <p>Serviço expresso para entregas que precisam de máxima prioridade.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Agendamentos</h3>
+                    <p>Escolha a data e horário que melhor se adaptam à sua agenda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="sobre">
+        <div class="container">
+            <h2>Sobre a GL Express</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Motoboy para Coletas e Entregas na Grande São Paulo</h3>
+                    <p>Se você utiliza nossos serviços diariamente, recomendamos que realize o seu cadastro em nossa empresa para uma experiência ainda mais conveniente. Oferecemos a flexibilidade de pagamento a cada 15 dias.</p>
+                    <p>Todas as solicitações de serviços serão executadas mediante uma ordem de serviço completa, contendo os dados da sua empresa e as informações do transporte.</p>
+                    <p>Enviamos relatórios e faturas por e-mail, e você tem a opção de efetuar o pagamento através de boleto bancário ou transferência.</p>
+                    <a href="https://wa.me/5511999999999?text=Olá! Gostaria de me cadastrar como empresa." target="_blank" class="btn-primary">
+                        <i class="fab fa-whatsapp"></i>
+                        Cadastrar Empresa
+                    </a>
+                </div>
+                <div class="about-features">
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>Segurança</h4>
+                        <p>Transporte seguro e rastreado</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <h4>Rapidez</h4>
+                        <p>Entregas no menor tempo possível</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-handshake"></i>
+                        <h4>Confiança</h4>
+                        <p>Atendimento de qualidade</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>O Que Nossos Clientes Dizem</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Atendimento rápido, eficiente e de confiança! Sempre que preciso, posso contar com a GL Express."</p>
+                    <div class="testimonial-author">
+                        <strong>Mariana Silva</strong>
+                        <span>15/03/2024</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Serviço e atendimento excelente! Super recomendo! Pontualidade e profissionalismo em cada entrega."</p>
+                    <div class="testimonial-author">
+                        <strong>Roberto Santos</strong>
+                        <span>12/03/2024</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Nota mil! Muito responsável, transparente e confiável! Super indico para empresas e pessoas físicas."</p>
+                    <div class="testimonial-author">
+                        <strong>Construtora ABC</strong>
+                        <span>10/03/2024</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Excelente trabalho, pontual, prestativo, e cuidadoso com a mercadoria. Melhor serviço de motoboy da região!"</p>
+                    <div class="testimonial-author">
+                        <strong>Diego Luiz</strong>
+                        <span>08/03/2024</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Excelente, preço justo e de confiança. Atende todas as nossas necessidades de entrega com agilidade."</p>
+                    <div class="testimonial-author">
+                        <strong>Assessoria Documental</strong>
+                        <span>05/03/2024</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Rapidez, eficiência e ótimo atendimento! Sempre disponíveis quando precisamos. Recomendo!"</p>
+                    <div class="testimonial-author">
+                        <strong>Eurides Donatti</strong>
+                        <span>02/03/2024</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="rating-summary">
+                <div class="rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p><strong>5.0 de 5</strong> com base em 127 avaliações</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2>Perguntas Frequentes</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Por que utilizar a GL Express?</h3>
+                    <p>A GL Express facilita o processo de entregas na Grande São Paulo, trazendo rapidez e agilidade para o seu dia a dia. Caso precise de suporte durante uma entrega, estaremos sempre à prontidão para te ajudar!</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>O que a GL Express oferece?</h3>
+                    <p>A GL Express oferece transporte de encomendas via motoboy ou utilitário, com segurança e pontualidade garantidas.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Como solicito uma entrega/coleta?</h3>
+                    <p>Existem 2 formas: através da ligação para (11) 99999-9999 ou através do nosso WhatsApp: 11 99999-9999</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Quais mercadorias podem ser transportadas?</h3>
+                    <p>Volumes de pequeno porte, envelopes, documentos, materiais pessoais com peso máximo de 25kg (por solicitação).</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Qual o tamanho e peso que posso enviar?</h3>
+                    <p>O item a ser entregue pelo Motofretista deve caber completamente dentro de um baú de 44 cm de comprimento, 42 cm de largura e 47 cm de altura com a tampa fechada. Com peso máximo de 20 kg.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Quais as formas de pagamento?</h3>
+                    <p>Aceitamos cartões de crédito/débito, Dinheiro, Mercado Pago, PIX ou Transferência Bancária.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Qual horário de funcionamento?</h3>
+                    <p>O horário de funcionamento da GL Express é das 07h às 18h00, de segunda a sábado!</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Quais são as regiões atendidas?</h3>
+                    <p>Atendemos toda a Grande São Paulo, incluindo Zona Norte, Sul, Leste, Oeste e ABC. Fazemos entregas para litoral e interior também.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contato">
+        <div class="container">
+            <h2>Fale Conosco</h2>
+            <p>Para agendamentos de entregas converse com nossa equipe de atendimento</p>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <a href="https://wa.me/5511999999999" target="_blank">(11) 99999-9999</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>E-mail</h3>
+                    <a href="mailto:contato@glexpress.com.br">contato@glexpress.com.br</a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Endereço</h3>
+                    <p>R. das Flores, 123 – Centro, São Paulo – SP, 01234-567</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Horário de Atendimento</h3>
+                    <p>Segunda à Sexta: 07h às 18h<br>Sábado: 07h às 15h</p>
+                </div>
+            </div>
+            
+            <div class="contact-whatsapp">
+                <a href="https://wa.me/5511999999999" target="_blank" class="btn-primary btn-large">
+                    <i class="fab fa-whatsapp"></i>
+                    Falar via WhatsApp Agora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GL Express</h3>
+                    <p>Motoboy para entregas e coletas rápidas e seguras na Grande São Paulo.</p>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                        <li><a href="#orcamento">Orçamento</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contato Rápido</h4>
+                    <p><i class="fab fa-whatsapp"></i> (11) 99999-9999</p>
+                    <p><i class="fas fa-envelope"></i> contato@glexpress.com.br</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 GL Express - Todos os direitos reservados</p>
+                <p>CNPJ: 00.000.000/0001-00 | Nota fiscal em todas as operações</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5511999999999?text=Olá! Preciso de um motoboy." target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Form submission to WhatsApp
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const nome = formData.get('nome');
+            const transporte = formData.get('transporte');
+            const coleta = formData.get('coleta');
+            const entrega = formData.get('entrega');
+            const whatsapp = formData.get('whatsapp');
+            const pagamento = formData.get('pagamento');
+            
+            const message = `*Nova Solicitação de Orçamento - GL Express*%0A%0A` +
+                `*Nome:* ${nome}%0A` +
+                `*WhatsApp:* ${whatsapp}%0A` +
+                `*O que será transportado:* ${transporte}%0A` +
+                `*Endereço de coleta:* ${coleta}%0A` +
+                `*Endereço de entrega:* ${entrega}%0A` +
+                `*Forma de pagamento:* ${pagamento}%0A%0A` +
+                `Por favor, envie-me um orçamento para esta entrega.`;
+            
+            const whatsappUrl = `https://wa.me/5511999999999?text=${message}`;
+            window.open(whatsappUrl, '_blank');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuToggle = document.createElement('button');
+        mobileMenuToggle.className = 'mobile-menu-toggle';
+        mobileMenuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+        
+        const headerMain = document.querySelector('.header-main');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        if (window.innerWidth <= 768) {
+            headerMain.insertBefore(mobileMenuToggle, headerMain.firstChild);
+            
+            mobileMenuToggle.addEventListener('click', function() {
+                navMenu.classList.toggle('active');
+                this.innerHTML = navMenu.classList.contains('active') ? 
+                    '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+            });
+        }
+    </script>
+</body>
+</html>
